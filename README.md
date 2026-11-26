@@ -42,19 +42,19 @@ A cloud-based multi-tenant inventory management platform featuring product, cust
 
 An appointment management platform designed for clinics, featuring appointment scheduling and a WhatsApp bot for streamlined communication.
 
-**Tech Stack:** Web Development, Backend Integration, WhatsApp Bot.
+**Tech Stack:** Next.js, JavaScript, Node.js, Express.js, PostgreSQL, WhatsApp Bot.
 
 #### ✈️ [Luxe Travel Plans – Cruise Booking Platform](https://luxetravelplans.com)
 
-A travel booking platform focused on cruise experiences, providing users with an interface to explore and book travel options.
+A cruise booking platform that enables users to explore cruise packages, compare travel options, and plan their trips through an intuitive booking experience.
 
-**Tech Stack:** Web Development, Frontend Development, API Integration.
+**Tech Stack:** Next.js, JavaScript, Google Maps, API Integration.
 
 #### 🔨 [Myrtle Beach Auction – Auction Platform](https://myrtlebeachauction.com)
 
-An online auction platform designed to facilitate browsing and participation in auction listings.
+A real-time auction and marketplace platform featuring both static and live video-streamed auctions. Supports live bidding, product listings, multi-role user management, shipping management, providing a complete auction-to-delivery experience.
 
-**Tech Stack:** Frontend Development, Web Application Development.
+**Tech Stack:** React.js, JavaScript, Socket.io, WebRTC, Stripe, Automation, API Integration.
 
 #### 📚 Virtual Learning System (VLS)
 
