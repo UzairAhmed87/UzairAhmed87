@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Uzair Ahmed</h1>
-<h3 align="center">A passionate MERN Stack & React Native Developer | CS Undergrad | AI Enthusiast</h3>
+<h3 align="center">A passionate FULL Stack & React Native Developer | CS Undergrad | AI Enthusiast</h3>
 
 <p align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200"/>
@@ -18,7 +18,7 @@
 ### 🙋‍♂️ About Me
 
 - 🎓 CS Undergrad with a focus on Full-Stack Development & Artificial Intelligence
-- 💻 Currently building with MERN, React Native, C++, Qt & PostgreSQL
+- 💻 Currently building with MERN/PERN, Next.js, React Native & ASP.net core
 - 📚 Constant learner, always exploring new technologies
 - 🤝 Passionate about collaborating in teams and contributing to impactful projects
 - 🚀 Interested in scalable web applications, mobile development, and AI-driven solutions
