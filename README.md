@@ -12,10 +12,10 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,nodejs,express,mongodb,postgres,python,dotnet,cpp,c,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,bootstrap,nodejs,express,mongodb,postgres,python,dotnet,cpp,c,github" />
 </p>
 
-**Also working with:** ASP.NET Core, C#, Entity Framework Core, SQL Server, NumPy, Pandas, Scikit-learn.
+**Also working with:** Angular,ASP.NET Core, C#, Entity Framework Core, SQL Server, NumPy, Pandas, Scikit-learn.
 
 ---
 
